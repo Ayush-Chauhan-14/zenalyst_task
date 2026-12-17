@@ -1,0 +1,18 @@
+source,record_id,exception_type,note
+bank,T26071700170,unmatched,Bank charge not booked in Tally
+bank,T26081200447,unmatched,Bank charge not booked in Tally
+tally,PMT-1841,duplicate,Same payment entered twice (see PMT-1831)
+tally,PMT-1888,amount_mismatch,"Voucher says 105686.66, bank paid 105668.66"
+tally,PMT-2043,duplicate,Same payment entered twice (see PMT-2030)
+tally,PMT-2325,duplicate,Same payment entered twice (see PMT-2322)
+tally,PMT-2361,duplicate,Same payment entered twice (see PMT-2354)
+tally,PMT-2383,unmatched,No bank line yet: cheque or deposit not cleared in the data period
+tally,PMT-2399,unmatched,No bank line yet: cheque or deposit not cleared in the data period
+tally,PMT-2401,unmatched,No bank line yet: cheque or deposit not cleared in the data period
+tally,RCT-0424,amount_mismatch,Bank credit is Rs 23.60 less than the voucher: customer's bank deducted charges
+tally,RCT-0433,amount_mismatch,Bank credit is Rs 17.70 less than the voucher: customer's bank deducted charges
+tally,RCT-0484,amount_mismatch,"RCT-0484 + RCT-0485 total 515650.86, bank credited 515639.06"
+tally,RCT-0497,amount_mismatch,Recorded as a receipt; the bank shows a debit of the same amount
+tally,RCT-0530,amount_mismatch,Bank credit is Rs 29.50 less than the voucher: customer's bank deducted charges
+tally,RCT-0542,amount_mismatch,"RCT-0542 + RCT-0543 total 1131252.06, bank credited 1131222.56"
+tally,RCT-0578,unmatched,No bank line yet: cheque or deposit not cleared in the data period

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mini MIS Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;margin:16px;color:#222}
+table{border-collapse:collapse;margin:8px 0}th,td{border:1px solid #bbb;padding:4px 8px;text-align:left}
+td.num{text-align:right}th{background:#eee}h2{margin:18px 0 4px}
+</style></head><body>
+<h1>Mini MIS Dashboard</h1>
+<label>Month <select id="month"></select></label>
+<h2>MIS figures</h2><table id="mis"></table>
+<h2>Top 5 vendors</h2><table id="vendors"></table>
+<h2>Exceptions</h2>
+<label>Type <select id="etype"></select></label> <span id="ecount"></span>
+<table id="exc"></table>
+<h2>Trend</h2><table id="trend"></table>
+<script id="data" type="application/json">{"exceptions": [{"exception_type": "unmatched", "month": "2026-07", "note": "Bank charge not booked in Tally", "record_id": "T26071700170", "source": "bank"}, {"exception_type": "unmatched", "month": "2026-08", "note": "Bank charge not booked in Tally", "record_id": "T26081200447", "source": "bank"}, {"exception_type": "duplicate", "month": "2026-07", "note": "Same payment entered twice (see PMT-1831)", "record_id": "PMT-1841", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-07", "note": "Voucher says 105686.66, bank paid 105668.66", "record_id": "PMT-1888", "source": "tally"}, {"exception_type": "duplicate", "month": "2026-08", "note": "Same payment entered twice (see PMT-2030)", "record_id": "PMT-2043", "source": "tally"}, {"exception_type": "duplicate", "month": "2026-09", "note": "Same payment entered twice (see PMT-2322)", "record_id": "PMT-2325", "source": "tally"}, {"exception_type": "duplicate", "month": "2026-09", "note": "Same payment entered twice (see PMT-2354)", "record_id": "PMT-2361", "source": "tally"}, {"exception_type": "unmatched", "month": "2026-09", "note": "No bank line yet: cheque or deposit not cleared in the data period", "record_id": "PMT-2383", "source": "tally"}, {"exception_type": "unmatched", "month": "2026-09", "note": "No bank line yet: cheque or deposit not cleared in the data period", "record_id": "PMT-2399", "source": "tally"}, {"exception_type": "unmatched", "month": "2026-09", "note": "No bank line yet: cheque or deposit not cleared in the data period", "record_id": "PMT-2401", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-07", "note": "Bank credit is Rs 23.60 less than the voucher: customer's bank deducted charges", "record_id": "RCT-0424", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-07", "note": "Bank credit is Rs 17.70 less than the voucher: customer's bank deducted charges", "record_id": "RCT-0433", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-08", "note": "RCT-0484 + RCT-0485 total 515650.86, bank credited 515639.06", "record_id": "RCT-0484", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-08", "note": "Recorded as a receipt; the bank shows a debit of the same amount", "record_id": "RCT-0497", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-09", "note": "Bank credit is Rs 29.50 less than the voucher: customer's bank deducted charges", "record_id": "RCT-0530", "source": "tally"}, {"exception_type": "amount_mismatch", "month": "2026-09", "note": "RCT-0542 + RCT-0543 total 1131252.06, bank credited 1131222.56", "record_id": "RCT-0542", "source": "tally"}, {"exception_type": "unmatched", "month": "2026-09", "note": "No bank line yet: cheque or deposit not cleared in the data period", "record_id": "RCT-0578", "source": "tally"}], "mis": {"2026-07": {"closing_bank_balance": 16845922.39, "expenses": 40326028.86, "net_cash_flow": -19604077.61, "payables_outstanding": 45643027.69, "receivables_outstanding": 100053528.96, "revenue": 49632299.0, "top_5_vendors": [{"net_amount": 3833817.74, "vendor": "Ravi Kumar Labour Contractor"}, {"net_amount": 2980527.82, "vendor": "Patil Bar Bending Works"}, {"net_amount": 2881388.38, "vendor": "Sri Balaji Cements Pvt Ltd"}, {"net_amount": 2236184.12, "vendor": "Ganesh Plumbing Supplies"}, {"net_amount": 2063325.67, "vendor": "Hampi Earthmovers \u0026 Equipment Hire"}], "unreconciled_amount": 590.0, "unreconciled_count": 1}, "2026-08": {"closing_bank_balance": 30115572.16, "expenses": 38958815.11, "net_cash_flow": 13269649.77, "payables_outstanding": 46777462.68, "receivables_outstanding": 106282003.18, "revenue": 57558782.0, "top_5_vendors": [{"net_amount": 4931432.29, "vendor": "Sri Balaji Cements Pvt Ltd"}, {"net_amount": 4316284.93, "vendor": "Manjunath Shuttering Works"}, {"net_amount": 4117589.88, "vendor": "Ravi Kumar Labour Contractor"}, {"net_amount": 2609265.23, "vendor": "Vijayanagar Steel Traders"}, {"net_amount": 1752127.59, "vendor": "Hampi Earthmovers \u0026 Equipment Hire"}], "unreconciled_amount": 118.0, "unreconciled_count": 1}, "2026-09": {"closing_bank_balance": 29922507.4, "expenses": 37554633.21, "net_cash_flow": -193064.76, "payables_outstanding": 44822708.19, "receivables_outstanding": 113854278.02, "revenue": 50834332.0, "top_5_vendors": [{"net_amount": 3598584.97, "vendor": "Vijayanagar Steel Traders"}, {"net_amount": 2877464.1, "vendor": "Patil Bar Bending Works"}, {"net_amount": 2544633.27, "vendor": "Ravi Kumar Labour Contractor"}, {"net_amount": 2451735.92, "vendor": "Surya Electricals \u0026 Cables"}, {"net_amount": 2414649.34, "vendor": "Annapurna Hardware Stores"}], "unreconciled_amount": 0, "unreconciled_count": 0}}, "months": ["2026-07", "2026-08", "2026-09"]}</script>
+<script>
+var D = JSON.parse(document.getElementById("data").textContent);
+var LABELS = [["revenue","Revenue"],["expenses","Expenses"],["net_cash_flow","Net cash flow"],
+  ["closing_bank_balance","Closing bank balance"],["receivables_outstanding","Receivables outstanding"],
+  ["payables_outstanding","Payables outstanding"],["unreconciled_count","Unreconciled count"],
+  ["unreconciled_amount","Unreconciled amount"]];
+function inr(n){
+  var neg = n < 0, parts = Math.abs(n).toFixed(2).split("."), i = parts[0];
+  var last = i.slice(-3), rest = i.slice(0, -3);
+  if (rest) { rest = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ",") + ","; }
+  return (neg ? "-" : "") + "\u20b9" + rest + last + "." + parts[1];
+}
+function cell(row, text, num){ var td = document.createElement("td"); td.textContent = text; if (num) td.className = "num"; row.appendChild(td); }
+function head(table, names){ table.textContent = ""; var tr = document.createElement("tr");
+  names.forEach(function(n){ var th = document.createElement("th"); th.textContent = n; tr.appendChild(th); }); table.appendChild(tr); }
+function option(sel, value, text){ var o = document.createElement("option"); o.value = value; o.textContent = text; sel.appendChild(o); }
+var monthSel = document.getElementById("month"), typeSel = document.getElementById("etype");
+D.months.forEach(function(m){ option(monthSel, m, m); });
+option(typeSel, "", "all");
+["unmatched","duplicate","amount_mismatch","needs_review"].forEach(function(t){ option(typeSel, t, t); });
+function render(){
+  var m = monthSel.value, f = D.mis[m], t = document.getElementById("mis");
+  head(t, ["Figure","Value"]);
+  LABELS.forEach(function(p){ var tr = document.createElement("tr"); cell(tr, p[1]);
+    cell(tr, p[0] === "unreconciled_count" ? String(f[p[0]]) : inr(f[p[0]]), true); t.appendChild(tr); });
+  var v = document.getElementById("vendors"); head(v, ["Vendor","Net amount"]);
+  f.top_5_vendors.forEach(function(x){ var tr = document.createElement("tr"); cell(tr, x.vendor); cell(tr, inr(x.net_amount), true); v.appendChild(tr); });
+  var e = document.getElementById("exc"); head(e, ["Source","Record","Type","Note"]);
+  var rows = D.exceptions.filter(function(x){ return x.month === m && (!typeSel.value || x.exception_type === typeSel.value); });
+  document.getElementById("ecount").textContent = rows.length + " shown";
+  rows.forEach(function(x){ var tr = document.createElement("tr"); cell(tr, x.source); cell(tr, x.record_id); cell(tr, x.exception_type); cell(tr, x.note); e.appendChild(tr); });
+}
+var tr = document.getElementById("trend"); head(tr, ["Month","Revenue","Expenses","Net cash flow","Receivables","Payables"]);
+D.months.forEach(function(m){ var f = D.mis[m], row = document.createElement("tr"); cell(row, m);
+  ["revenue","expenses","net_cash_flow","receivables_outstanding","payables_outstanding"].forEach(function(k){ cell(row, inr(f[k]), true); });
+  tr.appendChild(row); });
+monthSel.onchange = render; typeSel.onchange = render; render();
+</script></body></html>
